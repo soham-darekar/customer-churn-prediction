@@ -159,3 +159,22 @@ It reads `data/Telco-Customer-Churn.csv` and writes the EDA charts to `reports/`
 ## Author
 
 **Soham Darekar** · [GitHub](https://github.com/soham-darekar)
+
+# Customer Churn Prediction – ChurnSense AI
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-brightgreen?logo=streamlit)](https://soham-darekar-p9y3r4cvifkqgvwnarnyah.streamlit.app/)
+
+## 🚀 Live Application
+
+Try the deployed application:
+
+**[Open ChurnSense AI – Live Demo](https://soham-darekar-p9y3r4cvifkqgvwnarnyah.streamlit.app/)**
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- Machine Learning
+- Groq AI
+- SQLite
+- Data Analytics
